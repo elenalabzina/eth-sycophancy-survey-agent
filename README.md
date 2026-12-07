@@ -8,6 +8,8 @@ Local testing prototype developed by **Dr. Elena Labzina (October 2026)**. A [Qw
 
 See [Treatment methodology](docs/sycophancy_methodology.md) for the rationale behind the two agent policies.
 
+The [PET research reading guide](docs/pet-literature/README.md) summarizes research on sycophancy, persuasion and meaning-making in conversations with LLMs.
+
 ## How it works
 
 The agent offers two conversational conditions for the same discussion topics. Both run on **the same local language model**; what changes is the way the agent is instructed to respond.
